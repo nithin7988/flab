@@ -1,0 +1,62 @@
+<\!DOCTYPE html>
+<html lang="en">
+<head>
+<title>user login</title>
+</head>
+<div>
+<center><h1 id="message">welcome!</h1></center>
+<script>
+function changeText(){
+document.getElementById("message").innerHTML="hi user, happy shopping";
+}
+</script>
+<body>
+<div>
+<h1>Welcome to PS mobiles online store</h1>
+</div>
+</body>
+<h1><center>user details</center></h2>
+<form>
+<center><label for="name">Name:</label></center>
+<center><input type="text" id="stuname" name:"stuname" required></center>
+<br><br><br>
+<center><label for="age">age:</label></center>
+<center><input type="numbers" name:"age" required></center>
+<br><br><br>
+<center><label for="email">email:</label></center>
+<center><input type="email" id="email" name="email"></center>
+<br><br><br>
+<center><label for="password">password:</label></center>
+<center><input type="password" name:"password" minlength:"6" required></center>
+<br><br><br>
+<center><label for="phone number">phone number:</label></center>
+<center><input type="tel" pattern:"[0-9]{10}" required></center>
+<br><br><br>
+<center><button onclick="changeText()">Login</button></center>
+<br><br><br>
+<a href="PS mobiles.html">go to PS mobiles page </a>
+<br><br><br>
+<a href="feedback.html">go to feedback page </a>
+<br><br><br>
+</form>
+<meta charset="UTF-8">
+    <title>Background Image Example</title>
+    <style>
+        body {
+
+            background-image: url('download.png'); 
+            
+          
+            background-repeat: no-repeat; 
+
+            background-size: cover; 
+            
+            
+            background-position: center; 
+            
+            
+            background-attachment: fixed; 
+        }
+    </style>
+</head>
+</html>

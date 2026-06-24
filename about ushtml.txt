@@ -1,0 +1,17 @@
+<html>
+<head>
+
+<h1><tittle><center>about us:</center>
+</tittle></h1>
+</head>
+<body>
+
+<div style="background-color:lightyellow;padding:50px;width:100%;">
+
+<h1><p>The highest compliment we receive is the trust of our customers.Fair prices and honest repairs every single time.Selling with integrity, servicing with a smile.No hidden fees, no unnecessary repairs.Your trusted partner in the digital world.
+</h1>
+</div>
+</body>
+</html>
+
+
